@@ -61,7 +61,7 @@ class App {
       el('div', { class: 'buttons' },
         el('button', { class: 'btn', onclick: () => { this.audio.play('click'); this.showNewGame(); } }, '🚉 はじめから'),
         el('button', { class: 'btn blue', disabled: !hasSave, onclick: () => { this.audio.play('click'); this.loadGame(); } }, '📂 つづきから')),
-      el('div', { class: 'foot' }, '線路をつないで、町を育てて、日本一の鉄道会社をめざそう！'));
+      el('div', { class: 'foot' }, '線路をつないで、町を育てて、みんなに愛される鉄道会社をめざそう！'));
     document.getElementById('ui').appendChild(t);
   }
 
